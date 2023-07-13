@@ -9,6 +9,16 @@ The following hardware is needed:
 
 Flash the Micro SD card on your dev kit with belenaEtcher and the image from https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image.
 
+# Update, Upgrade, Autoremove
+
+Let's start the familiar apt update, upgrade, and auto-remove to make sure the device is up to date.
+
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get auto-remove
+```
+
 # Install JayRadar
 
 First clone the repository, and navigate into that folder.
@@ -31,6 +41,21 @@ Then you can run main.py in backend. Make sure to navigate to the backend direct
 ```bash
 cd /absolute_path_here/SCARP2023-JayRadar/backend
 python3 ./main.py
+```
+
+# OS Changes
+
+Fist, I recommend changing the default desktop environment to multi-user. This will disable the graphical interface by default.
+
+```bash
+sudo systemctl set-default multi-user.target
+sudo reboot
+```
+
+You will now have to log into the jetson on boot. The default username and password is jetson, jetson. To launch light dm, log in then enter the following command:
+
+```bash
+sudo systemctl start lightdm
 ```
 
 # Development notes
