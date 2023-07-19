@@ -47,13 +47,13 @@ cd torchvision
 python3 setup.py install --user
 ```
 
-## Install Remaining dependencies
+# Install Remaining dependencies
 
 ```bash
 pip3 install ultralytics fastapi uvicorn[standard] pynetworktables python-multipart
 ```
 
-## Troubleshooting
+# Troubleshooting
 
 You may need to update numpy with:
 
@@ -61,7 +61,7 @@ You may need to update numpy with:
 pip3 install numpy --upgrade
 ```
 
-## Notes for Devleopment
+# Notes for Devleopment
 
 If you use vscode for development, it won't launch. As a workaround, launch it from the terminal after installing it with:
 
