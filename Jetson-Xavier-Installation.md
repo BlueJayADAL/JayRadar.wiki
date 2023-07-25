@@ -61,7 +61,7 @@ You may need to update numpy with:
 pip3 install numpy --upgrade
 ```
 
-# Notes for Devleopment
+# Notes for Development
 
 If you use vscode for development, it won't launch. As a workaround, launch it from the terminal after installing it with:
 
