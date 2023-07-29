@@ -50,7 +50,7 @@ python3 setup.py install --user
 # Install Remaining dependencies
 
 ```bash
-pip3 install ultralytics fastapi uvicorn[standard] pynetworktables python-multipart
+pip3 install -r requirements.txt
 ```
 
 # Troubleshooting
