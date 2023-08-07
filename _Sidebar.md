@@ -1,6 +1,5 @@
-# Home
+# [Home](https://github.com/BlueJayADAL/JayRadar/wiki)
 
-[Home](https://github.com/BlueJayADAL/JayRadar/wiki)
 
 # Installation Instructions
 
@@ -12,6 +11,4 @@
 
 [Raspberry Pi 4](https://github.com/BlueJayADAL/JayRadar/wiki/Raspberry-Pi-4-Installation)
 
-# Model Training
-
-[YOLOv8 Pipe](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
+# [Custom Model Training](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
