@@ -1,7 +1,7 @@
 # Flash the Operating System
 
-Follow the instructions here to install the latest jetpack release (5.1.1)
-https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write
+Follow the instructions [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit#write) to install the latest jetpack release (5.1.1)
+
 
 # Update, Upgrade, Auto-Remove Cycle
 
@@ -28,8 +28,8 @@ sudo apt install nano
 
 # Install Pytorch
 
-Then visit https://developer.download.nvidia.com/compute/redist/jp/ and select the newest version number.
-As of writing this, that's https://developer.download.nvidia.com/compute/redist/jp/v512/pytorch/.
+Then visit [the nvidia website](https://developer.download.nvidia.com/compute/redist/jp/) and select the newest version number.
+As of writing this, that's [this one](https://developer.download.nvidia.com/compute/redist/jp/v512/pytorch/).
 
 ```bash
 wget https://developer.download.nvidia.com/compute/redist/jp/v512/pytorch/torch-2.1.0a0+41361538.nv23.06-cp38-cp38-linux_aarch64.whl
