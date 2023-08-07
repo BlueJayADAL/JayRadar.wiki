@@ -15,3 +15,8 @@
 
 [Custom Model Training](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
 
+<style>
+	#wiki-pages-box {
+		visibility: hidden;
+	}
+</style>
