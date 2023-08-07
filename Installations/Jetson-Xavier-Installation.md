@@ -29,20 +29,20 @@ sudo apt install nano
 # Install Pytorch
 
 Then visit [the nvidia website](https://developer.download.nvidia.com/compute/redist/jp/) and select the newest version number.
-As of writing this, that's [this one](https://developer.download.nvidia.com/compute/redist/jp/v512/pytorch/).
+As of writing this, that's [this one](https://developer.download.nvidia.com/compute/redist/jp/v511/pytorch/). Please ensure that this matches your torchvision version!
 
 ```bash
-wget https://developer.download.nvidia.com/compute/redist/jp/v512/pytorch/torch-2.1.0a0+41361538.nv23.06-cp38-cp38-linux_aarch64.whl
-pip3 install ./torch-2.1.0a0+41361538.nv23.06-cp38-cp38-linux_aarch64.whl
+wget https://developer.download.nvidia.com/compute/redist/jp/v511/pytorch/torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
+pip3 install ./torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
 ```
 
 # Install Torchvision
 
-Visit https://github.com/pytorch/vision and check the tags. Select the latest one (v0.15.2 as of writing this) Make sure to specify that branch, then build from source.
+Visit the [torchvision github](https://github.com/pytorch/vision) and check the tags. Select the latest one, or the one compatible with your pytorch version (v0.15.1 as of writing this) Make sure to specify that branch, then build from source.
 
 ```bash
 sudo apt install libjpeg libpng
-git clone --branch v0.15.2 https://github.com/pytorch/vision torchvision
+git clone --branch v0.15.1 https://github.com/pytorch/vision torchvision
 cd torchvision
 python3 setup.py install --user
 ```
