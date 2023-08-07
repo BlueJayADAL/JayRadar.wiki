@@ -1,14 +1,17 @@
-# [Home](https://github.com/BlueJayADAL/JayRadar/wiki)
+[Home](https://github.com/BlueJayADAL/JayRadar/wiki)
 
+<details>
+<summary>Installation Instructions </summary>
 
-# Installation Instructions
+* [Jetson Nano](https://github.com/BlueJayADAL/JayRadar/wiki/Jetson-Nano-U20-Installation)
 
-[Jetson Nano](https://github.com/BlueJayADAL/JayRadar/wiki/Jetson-Nano-U20-Installation)
+* [Jetson Xavier](https://github.com/BlueJayADAL/JayRadar/wiki/Jetson-Xavier-Installation)
 
-[Jetson Xavier](https://github.com/BlueJayADAL/JayRadar/wiki/Jetson-Xavier-Installation)
+* [Orange Pi 5](https://github.com/BlueJayADAL/JayRadar/wiki/Orange-Pi-5-Installation)
 
-[Orange Pi 5](https://github.com/BlueJayADAL/JayRadar/wiki/Orange-Pi-5-Installation)
+* [Raspberry Pi 4](https://github.com/BlueJayADAL/JayRadar/wiki/Raspberry-Pi-4-Installation)
 
-[Raspberry Pi 4](https://github.com/BlueJayADAL/JayRadar/wiki/Raspberry-Pi-4-Installation)
+</details>
 
-# [Custom Model Training](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
+[Custom Model Training](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
+
