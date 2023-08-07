@@ -1,4 +1,13 @@
+<details>
+<summary>General </summary>
+
 * [Home](https://github.com/BlueJayADAL/JayRadar/wiki)
+
+* [Custom Model Training](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
+
+* [Development Setup](https://github.com/BlueJayADAL/JayRadar/wiki/Development-Setup)
+
+</details>
 
 <details>
 <summary>Installation Instructions </summary>
@@ -13,7 +22,5 @@
 
 </details>
 
-* [Custom Model Training](https://github.com/BlueJayADAL/JayRadar/wiki/YOLOv8-Model-Training)
 
-* [Development Setup](https://github.com/BlueJayADAL/JayRadar/wiki/Development-Setup)
 
