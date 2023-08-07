@@ -7,7 +7,7 @@ The following hardware is needed:
 
 # Flash the Image
 
-Flash the Micro SD card on your dev kit with belenaEtcher and the image from https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image.
+Flash the Micro SD card on your dev kit with belenaEtcher and the image from [Qengineering](https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image).
 
 # Update, Upgrade, Autoremove
 
