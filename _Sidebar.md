@@ -24,8 +24,7 @@
 
 
 
-<style>
-	#wiki-pages-box {
-		visibility: hidden;
-	}
-</style>
+<details>
+<summary>Documentation </summary>=
+
+</details>
