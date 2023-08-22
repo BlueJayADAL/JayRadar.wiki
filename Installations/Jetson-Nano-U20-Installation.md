@@ -42,8 +42,8 @@ pip3 install -r requirements.txt
 ```bash
 cd ../client
 sudo apt-get install npm
-npm install
-npm run build
+sudo npm install
+sudo npm run build
 ```
 
 Finally, update constants.py with your ip address, and networktable ip address.
