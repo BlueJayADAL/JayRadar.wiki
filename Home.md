@@ -13,10 +13,3 @@ The vision pipeline comprises a series of data pipes, each responsible for apply
 As the data progresses through the various pipes, it ultimately reaches the output stage of the pipeline. Here, the data is posted to the network tables for FIRST Robotics Teams. Additionally, the frames can be locally displayed or transmitted to a web server from this section of the pipeline. 
 
 The advantage of this approach lies in the flexibility and simplicity of the pipeline architecture. Creating a new source, pipe, or output is as straightforward as creating a child of the base class. This standardized template ensures clarity and ease for future implementations of sources, pipes, and outputs. 
-
-# Getting Started
-
-To install JayRadar, see the following options:
-
-1. [Jetson Nano Installation](https://github.com/BlueJayADAL/SCARP2023-JayRadar/wiki/Jetson-Nano-Installation)
-2. [Jetson Xavier Installation](https://github.com/BlueJayADAL/SCARP2023-JayRadar/wiki/Jetson-Xavier-Installation)
