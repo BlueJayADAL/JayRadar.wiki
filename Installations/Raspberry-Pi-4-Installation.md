@@ -15,17 +15,17 @@ sudo apt-get auto-remove
 Clone the repository, and run 
 
 ```bash
-cd /absolute_path_here/api
+cd ./api
 pip3 install -r requirements.txt
 ```
 
 # Client Installation
 
 ```bash
-cd /absolute_path_here/client
+cd ../client
 sudo apt-get install npm
-npm install
-npm run build
+sudo npm install
+sudo npm run build
 ```
 
 # Troubleshooting
