@@ -61,8 +61,8 @@ To install the client you need to install npm and node js then install and run t
 ```bash
 cd ../client
 sudo apt-get install npm
-npm install
-npm run build
+sudo npm install
+sudo npm run build
 ```
 
 # Troubleshooting
