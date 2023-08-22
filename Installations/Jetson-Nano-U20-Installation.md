@@ -28,19 +28,19 @@ git clone https://github.com/BlueJayADAL/SCARP2023-JayRadar
 cd ./SCARP2023-JayRadar
 ```
 
-## API Installation
+# API Installation
 
 Then install dependencies. Feel free to create a virtual environment first.
 
 ```bash
-cd /absolute_path_here/api
+cd /api
 pip3 install -r requirements.txt
 ```
 
-## Client Installation
+# Client Installation
 
 ```bash
-cd /absolute_path_here/client
+cd ../client
 sudo apt-get install npm
 npm install
 npm run build
