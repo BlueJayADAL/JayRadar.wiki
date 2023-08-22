@@ -57,7 +57,7 @@ python3 ./main.py
 
 # OS Changes
 
-Fist, I recommend changing the default desktop environment to multi-user. This will disable the graphical interface by default.
+First, I recommend changing the default desktop environment to multi-user. This will disable the graphical interface by default.
 
 ```bash
 sudo systemctl set-default multi-user.target
